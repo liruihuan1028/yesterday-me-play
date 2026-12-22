@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>昨天的我 · 时间悖论</title>
+    <script type="module" crossorigin src="./assets/index-BGR8NWW0.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DPYAz5-9.css">
+  </head>
+  <body>
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <header>
+      <div class="brand">
+        <svg
+          viewBox="0 0 32 32"
+          width="38"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.6"
+          stroke-linejoin="round"
+        >
+          <path d="M5 3h22M5 29h22M8 3v6l7 7-7 7v6M24 3v6l-7 7 7 7v6" />
+          <path fill="currentColor" stroke="none" d="M11 8h10l-5 5zm0 18 5-6 5 6z" />
+        </svg>
+        昨天的我 <small>时间悖论</small>
+      </div>
+      <nav>
+        <button data-do="levels"><i data-icon="grid"></i>选关</button>
+        <button data-do="sound" aria-label="音效"></button>
+        <button data-do="help" aria-label="玩法说明"><i data-icon="help"></i></button>
+        <button data-do="pause" aria-label="暂停"><i data-icon="pause"></i></button>
+      </nav>
+    </header>
+    <main>
+      <section class="scene">
+        <canvas id="board" aria-label="游戏地图"></canvas>
+        <div id="legend"></div>
+      </section>
+      <section id="panel">
+        <div class="intro">
+          <div class="chapter" id="chapter"></div>
+          <h1></h1>
+          <p id="hint"></p>
+        </div>
+        <section id="time">
+          <div class="summary">
+            <b><i data-icon="clock"></i>时间轴</b><span id="round"></span><span id="beat"></span>
+          </div>
+          <div id="tracks"></div>
+          <div id="edit"></div>
+        </section>
+        <section id="controls">
+          <div class="pad">
+            <button data-do="UP" aria-label="上">↑</button>
+            <button data-do="LEFT" aria-label="左">←</button>
+            <button data-do="DOWN" aria-label="下">↓</button>
+            <button data-do="RIGHT" aria-label="右">→</button>
+          </div>
+          <button data-do="wait"><i data-icon="wait"></i>等待</button>
+          <button data-do="use"><i data-icon="bolt"></i>互动</button>
+          <button class="primary" data-do="end"><i data-icon="skip"></i>结束本轮</button>
+        </section>
+        <div class="tools">
+          <button data-do="reset"><i data-icon="reset"></i>重置本轮</button>
+          <button data-do="retry"><i data-icon="retry"></i>重试关卡</button>
+        </div>
+        <div id="notice" role="status"></div>
+      </section>
+    </main>
+    <footer>方向键 / WASD 移动　 ·　 空格 等待　 ·　 E 互动　 ·　 Enter 结束本轮</footer>
+    <dialog></dialog>
+  </body>
+</html>
