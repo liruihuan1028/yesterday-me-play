@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>昨天的我 · 时间悖论</title>
-    <script type="module" crossorigin src="./assets/index-Bmk9hQyp.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C-cbGDoV.css">
+    <script type="module" crossorigin src="./assets/index-aRPKcrVH.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DdsdVQJh.css">
   </head>
   <body class="at-home">
     <canvas id="sky" aria-hidden="true"></canvas>
@@ -35,7 +35,9 @@
       <div class="eyebrow">YESTERDAY ME</div>
       <h1>昨天的我</h1>
       <div class="subtitle">时间悖论</div>
-      <canvas id="island" width="260" height="114" aria-hidden="true"></canvas>
+      <button id="watch" data-do="watch" aria-label="拨动怀表">
+        <canvas id="island" width="260" height="114" aria-hidden="true"></canvas>
+      </button>
       <p>留下昨天的脚步，和过去的自己一起解谜。</p>
       <div id="menu"></div>
       <p id="save-info"></p>
@@ -55,7 +57,8 @@
         </div>
         <section id="time">
           <div class="summary">
-            <b id="recording" aria-live="polite">正在记录脚步</b><span id="round"></span><span id="beat"></span>
+            <b id="recording" aria-live="polite">正在记录脚步</b><span id="round"></span
+            ><span id="beat"></span>
           </div>
           <div id="tracks"></div>
           <div id="edit"></div>
