@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>昨天的我 · 时间悖论</title>
-    <script type="module" crossorigin src="./assets/index-Cj4oJvul.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C7bHr31o.css">
+    <script type="module" crossorigin src="./assets/index-C5yewQMf.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C4y_Q9SS.css">
   </head>
   <body class="at-home">
     <canvas id="sky" aria-hidden="true"></canvas>
@@ -54,7 +54,7 @@
       <section id="panel">
         <div class="intro">
           <div class="chapter" id="chapter"></div>
-          <h1 id="title"></h1>
+          <div class="mission-title"><h1 id="title"></h1><button data-do="goal" id="goal"></button></div>
           <div id="lesson"></div>
           <p id="hint" aria-live="polite"></p>
         </div>
@@ -73,19 +73,28 @@
             <button data-do="DOWN" aria-label="下">↓</button>
             <button data-do="RIGHT" aria-label="右">→</button>
           </div>
-          <button data-do="wait"><i data-icon="wait"></i>等待</button>
-          <button data-do="use"><i data-icon="bolt"></i>互动</button>
+          <div id="freeze-guide" hidden>
+            <strong>❄ 定格分身</strong>
+            <small></small>
+          </div>
+          <button data-do="wait">原地等 1 拍</button>
+          <button data-do="use">按开关</button>
           <button class="primary" data-do="end"><i data-icon="skip"></i>结束本轮</button>
         </section>
         <div class="tools">
           <button data-do="clue"><i data-icon="clue"></i>提示</button>
+          <button data-do="plates" hidden>机关</button>
+          <button data-do="undo" title="撤销上一步 (Z)" disabled>撤销</button>
           <button data-do="reset"><i data-icon="reset"></i>重置本轮</button>
           <button data-do="retry"><i data-icon="retry"></i>重试关卡</button>
         </div>
         <div id="notice" role="status"></div>
       </section>
     </main>
-    <footer>方向键 / WASD 移动　 ·　 空格 等待　 ·　 E 互动　 ·　 Enter 结束本轮</footer>
+    <footer>
+      方向键 / WASD 移动　 ·　
+      <span id="action-keys">空格 原地等 1 拍　 ·　 E 按开关　 ·　</span> Enter 结束本轮　 ·　 Z 撤销
+    </footer>
     <dialog></dialog>
   </body>
 </html>
