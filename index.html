@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>昨天的我 · 时间悖论</title>
-    <script type="module" crossorigin src="./assets/index-Df-2LNNR.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-1s6-wvC0.css">
+    <script type="module" crossorigin src="./assets/index-bGnOYZ5Z.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-SxHSuoIF.css">
   </head>
   <body class="at-home">
     <canvas id="sky" aria-hidden="true"></canvas>
@@ -26,7 +26,7 @@
       </div>
       <nav>
         <button data-do="levels"><i data-icon="grid"></i>选关</button>
-        <button data-do="sound" aria-label="音效"></button>
+        <button data-do="sound" aria-label="声音设置"></button>
         <button data-do="help" aria-label="玩法说明"><i data-icon="help"></i></button>
         <button data-do="pause" aria-label="暂停"><i data-icon="pause"></i></button>
       </nav>
@@ -42,7 +42,7 @@
     </section>
     <main>
       <section class="scene">
-        <canvas id="board" aria-label="游戏地图"></canvas>
+        <canvas id="board" aria-label="游戏地图，可上下左右滑动移动"></canvas>
         <div id="legend"></div>
       </section>
       <section id="panel">
@@ -71,6 +71,7 @@
           <button class="primary" data-do="end"><i data-icon="skip"></i>结束本轮</button>
         </section>
         <div class="tools">
+          <button data-do="clue"><i data-icon="clue"></i>提示</button>
           <button data-do="reset"><i data-icon="reset"></i>重置本轮</button>
           <button data-do="retry"><i data-icon="retry"></i>重试关卡</button>
         </div>
