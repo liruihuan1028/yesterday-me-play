@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>昨天的我 · 时间悖论</title>
-    <script type="module" crossorigin src="./assets/index-BGR8NWW0.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DPYAz5-9.css">
+    <script type="module" crossorigin src="./assets/index-Df-2LNNR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-1s6-wvC0.css">
   </head>
-  <body>
+  <body class="at-home">
     <canvas id="sky" aria-hidden="true"></canvas>
     <header>
       <div class="brand">
@@ -31,6 +31,15 @@
         <button data-do="pause" aria-label="暂停"><i data-icon="pause"></i></button>
       </nav>
     </header>
+    <section id="home" aria-label="游戏首页">
+      <div class="eyebrow">YESTERDAY ME</div>
+      <h1>昨天的我</h1>
+      <div class="subtitle">时间悖论</div>
+      <canvas id="island" width="260" height="114" aria-hidden="true"></canvas>
+      <p>留下昨天的脚步，和过去的自己一起解谜。</p>
+      <div id="menu"></div>
+      <p id="save-info"></p>
+    </section>
     <main>
       <section class="scene">
         <canvas id="board" aria-label="游戏地图"></canvas>
@@ -39,8 +48,9 @@
       <section id="panel">
         <div class="intro">
           <div class="chapter" id="chapter"></div>
-          <h1></h1>
-          <p id="hint"></p>
+          <h1 id="title"></h1>
+          <div id="lesson"></div>
+          <p id="hint" aria-live="polite"></p>
         </div>
         <section id="time">
           <div class="summary">
