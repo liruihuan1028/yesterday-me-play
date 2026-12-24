@@ -1,5 +1,5 @@
-const VERSION = "df4afb32-186e89e191";
-const FILES = {"manifest.webmanifest":"sha256-MaCXms0baULsoAdpNX8oovIWRfVJBjvUYGNFW7ZQjOU=","icon-180.png":"sha256-srskukmo6DoJyTpOi3hn/LFgYeK0U5/wqTe+Hs20lS8=","icon-192.png":"sha256-8ktxmUzAniz/lGwcpK1G7XdfLyTEhcmXGPoRjNOjS3w=","icon-512.png":"sha256-H5y8YZJuV2nIko/UrnqmsEUynp8MvoAFdkb4JlFRaSI=","assets/index-DDNHutX2.js":"sha256-MELbQ2inQMh6MESHV6utNzwcYcsCu4+QY7KjVCu9SsM=","assets/index-DgPc89eb.css":"sha256-TA05xp16PivDraeYTpDXN+f1Y8gdlDHaU4J6SoJfVUE=","index.html":"sha256-vjhimgjTY5tr9V/sO+N04k304PGpW4zZoUFb/6Walcc="};
+const VERSION = "25a5ff44-14bdb1e6ab";
+const FILES = {"manifest.webmanifest":"sha256-MaCXms0baULsoAdpNX8oovIWRfVJBjvUYGNFW7ZQjOU=","icon-180.png":"sha256-srskukmo6DoJyTpOi3hn/LFgYeK0U5/wqTe+Hs20lS8=","icon-192.png":"sha256-8ktxmUzAniz/lGwcpK1G7XdfLyTEhcmXGPoRjNOjS3w=","icon-512.png":"sha256-H5y8YZJuV2nIko/UrnqmsEUynp8MvoAFdkb4JlFRaSI=","assets/index-TSUFD0Zg.js":"sha256-d9lmn6or85GR/eYkXvOGNIKc5yAfZqmIZxoUB8+Xpss=","assets/index-CVo5T2lm.css":"sha256-OyHgkztJqYZTJL9alr5JwrfGEGVmIXgntlO+iWHN4wg=","index.html":"sha256-Ass1S/Wps5i8+/1bN61sbLH3AAA7TbCG8jqlCpD78go="};
 // The production build prepends VERSION and FILES (relative URLs and integrity values).
 const scope = self.registration.scope;
 const prefix = 'yesterday-me:' + scope + ':';
